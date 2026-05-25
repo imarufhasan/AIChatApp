@@ -68,3 +68,7 @@ dependencies {
     // Coroutines (suspend function er jonno lagbe)
     implementation(libs.kotlinx.coroutines.android.v181)
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
